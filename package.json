@@ -1,0 +1,15 @@
+{
+  "name": "board-router",
+  "version": "1.0.0",
+  "description": "Routes the copper tracks of a two-layer circuit board",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test",
+    "experiments": "node scripts/experiments.js"
+  }
+}
